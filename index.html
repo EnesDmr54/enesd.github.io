@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>TR Film & Dizi — Modern Öneri</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Login -->
+  <div id="loginPage" class="auth">
+    <h1>🎬 EnEr</h1>
+    <input type="text" id="username" placeholder="Kullanıcı Adı" />
+    <input type="password" id="password" placeholder="Şifre" />
+    <button onclick="login()">Giriş</button>
+    <p>Hesabın yok mu? <a onclick="showSignup()">Kayıt Ol</a></p>
+  </div>
+
+  <!-- Signup -->
+  <div id="signupPage" class="auth" style="display:none;">
+    <h1>Yeni Hesap Oluştur</h1>
+    <input type="text" id="newUsername" placeholder="Kullanıcı Adı" />
+    <input type="password" id="newPassword" placeholder="Şifre" />
+    <button onclick="signup()">Kayıt Ol</button>
+    <p>Zaten hesabın var mı? <a onclick="showLogin()">Giriş Yap</a></p>
+  </div>
+
+  <!-- App -->
+  <div id="mainPage" style="display:none;">
+    <header>
+      <h1>TR Film & Dizi</h1>
+
+      <!-- Search -->
+      <div class="search-bar">
+        <input id="searchInput" type="text" placeholder="🔍 Film/Dizi ara..." oninput="searchMovies()" />
+      </div>
+
+      <!-- Profil -->
+      <div class="profile">
+        <span>👤 <span id="profileName"></span></span>
+        <button id="profileToggle" class="dropbtn">☰</button>
+        <div id="profileMenu" class="dropdown-content">
+          <a id="themeBtn" onclick="toggleTheme()">🌙 Gece</a>
+          <a onclick="openFavorites()">❤️ Favoriler (<span id="favCount">0</span>)</a>
+          <a onclick="openSettings()">⚙️ Ayarlar</a>
+          <a onclick="logout()">🚪 Çıkış</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Kategoriler -->
+    <nav id="categoryBar" class="category-bar"></nav>
+6
+    <!-- İçerik -->
+    <main class="container">
+      <h2 id="sectionTitle">🔥 Popüler</h2>
+      <div id="movies" class="grid"></div>
+    </main>
+  </div>
+
+  <!-- Favoriler Modal -->
+  <div id="favoritesModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeFavorites()">&times;</span>
+      <h2>❤️ Favorilerim</h2>
+      <div id="favorites" class="grid"></div>
+    </div>
+  </div>
+
+  <!-- Ayarlar Modal -->
+  <div id="settingsModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeSettings()">&times;</span>
+      <h2>⚙️ Ayarlar</h2>
+      <input type="password" id="oldPassword" placeholder="Eski Şifre" />
+      <input type="password" id="newPassword1" placeholder="Yeni Şifre" />
+      <input type="password" id="newPassword2" placeholder="Yeni Şifre (Tekrar)" />
+      <button onclick="changePassword()">Şifreyi Değiştir</button>
+    </div>
+  </div>
+
+  <!-- Bildirim -->
+  <div id="notification-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

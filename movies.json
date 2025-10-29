@@ -1,0 +1,32 @@
+{
+  "Popüler": [
+    {
+      "title": "G.O.R.A",
+      "genre": "Komedi / Bilim Kurgu",
+      "poster": "https://upload.wikimedia.org/wikipedia/tr/3/3b/Gora.jpg",
+      "trailer": "https://www.youtube.com/watch?v=YP9lmhvHsi8"
+    },
+    {
+      "title": "Vizontele",
+      "genre": "Dram / Komedi",
+      "poster": "https://upload.wikimedia.org/wikipedia/tr/3/3e/Vizontele.jpg",
+      "trailer": "https://www.youtube.com/watch?v=cgFzxjG_LmM"
+    }
+  ],
+  "Komedi": [
+    {
+      "title": "Recep İvedik",
+      "genre": "Komedi",
+      "poster": "https://upload.wikimedia.org/wikipedia/tr/0/0d/Recep_Ivedik_film.jpg",
+      "trailer": "https://www.youtube.com/watch?v=8sY5z2JYebY"
+    }
+  ],
+  "Dram": [
+    {
+      "title": "Babam ve Oğlum",
+      "genre": "Dram",
+      "poster": "https://upload.wikimedia.org/wikipedia/tr/3/39/Babam_ve_O%C4%9Flum_film.jpg",
+      "trailer": "https://www.youtube.com/watch?v=8zy0wWwDG-s"
+    }
+  ]
+}
